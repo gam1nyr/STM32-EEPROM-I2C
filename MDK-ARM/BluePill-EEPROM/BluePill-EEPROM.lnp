@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"bluepill-eeprom\startup_stm32f103xb.o"
+"bluepill-eeprom\main.o"
+"bluepill-eeprom\stm32f1xx_it.o"
+"bluepill-eeprom\stm32f1xx_hal_msp.o"
+"bluepill-eeprom\eeprom.o"
+"bluepill-eeprom\stm32f1xx_hal_gpio_ex.o"
+"bluepill-eeprom\stm32f1xx_hal_i2c.o"
+"bluepill-eeprom\stm32f1xx_hal.o"
+"bluepill-eeprom\stm32f1xx_hal_rcc.o"
+"bluepill-eeprom\stm32f1xx_hal_rcc_ex.o"
+"bluepill-eeprom\stm32f1xx_hal_gpio.o"
+"bluepill-eeprom\stm32f1xx_hal_dma.o"
+"bluepill-eeprom\stm32f1xx_hal_cortex.o"
+"bluepill-eeprom\stm32f1xx_hal_pwr.o"
+"bluepill-eeprom\stm32f1xx_hal_flash.o"
+"bluepill-eeprom\stm32f1xx_hal_flash_ex.o"
+"bluepill-eeprom\stm32f1xx_hal_exti.o"
+"bluepill-eeprom\stm32f1xx_hal_tim.o"
+"bluepill-eeprom\stm32f1xx_hal_tim_ex.o"
+"bluepill-eeprom\stm32f1xx_hal_uart.o"
+"bluepill-eeprom\system_stm32f1xx.o"
+--strict --scatter "BluePill-EEPROM\BluePill-EEPROM.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "BluePill-EEPROM.map" -o BluePill-EEPROM\BluePill-EEPROM.axf
